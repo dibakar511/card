@@ -1,0 +1,52 @@
+body{
+    background-color: yellowgreen;
+    font-family: Arial, Helvetica, sans-serif;
+    Display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card{
+    background-color: whitesmoke;
+    width: 300px;
+    padding: 20px;
+    text-align: center; 
+    border-radius: 18px;
+    box-shadow: blue;
+    transition: transform 0.5s;
+}
+.card:hover{
+    transform: scale(1.05);
+}
+.card img{
+    width:120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50;
+    border: 4px solid black;
+    margin-bottom: 15px;
+}
+.card h2{
+    color: pink;
+    margin: 10px 0;
+}
+
+.card p{
+    color:#777;
+    font-size:18px;
+}
+
+.card button{
+    background-color: skyblue;
+    color: rgb(167, 11, 167);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    transition:background 0.5s
+}
+.car button:hover{
+    background: orangered;
+}
